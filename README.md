@@ -37,14 +37,14 @@
 - **上學期（Web）**：負責建置 RAG 問答、向量資料庫與關聯式資料庫，並完成前端頁面、帳號權限、知識庫管理與問題追蹤
 - **下學期（LINE + n8n）**：負責資料前處理，把系統操作影片整理成結構化文件；建置圖片辨識流程，用兩個 AI Agent 擷取截圖中的錯誤訊息，再透過 RAG 產生操作指引，完成 FAQ 查詢、報修進度查詢與 Gmail 通知功能
 
-### 醫療 AI 實作
+### 機器學習與深度學習實作
 
 | 主題 | 方法 | 
 |------|------| 
 | **[乳癌良惡性分類](https://github.com/evelynchou1220-beep/1029_breast-cancer-classification)** | LDA、QDA、SVM 比較（R） | 
-| 心電圖異常偵測 | 1D 殘差網路 + Focal Loss | 
-| 皮膚病變分類 | EfficientNetB0 遷移學習 | 
-| 眼底血管分割 | 簡化 U-Net | 
+| **[心電圖異常偵測](https://drive.google.com/file/d/1efH3VWy0sQstzex3Z8bnlVfCz6ysEDvl/view?usp=drive_link)** | 1D 殘差網路 + Focal Loss | 
+| **[皮膚病變分類](https://drive.google.com/file/d/1yIPbSbgZx53uNKOXTrLUUYOvsuG0dau2/view?usp=drive_link)** | EfficientNetB0 遷移學習 | 
+| **[眼底血管分割](https://drive.google.com/file/d/1ZzeL1hoRCWonF5aKfN4Y2tjvJLWdUWr1/view?usp=drive_link)** | 簡化 U-Net | 
 
 ### 其他專案
 
