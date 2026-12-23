@@ -42,10 +42,10 @@
 
 | 主題 | 方法 | 結果 |
 |------|------|------|
-| 乳癌良惡性分類(https://github.com/evelynchou1220-beep/1029_breast-cancer-classification) | LDA、QDA、SVM 比較（R） | RBF-SVM 測試集 F1 0.988 |
-| 心電圖異常偵測 | 1D 殘差網路 + Focal Loss | 測試集 macro F1 約 0.94 |
-| 皮膚病變分類 | EfficientNetB0 遷移學習 | 測試集 macro F1 0.65（自建 CNN 為 0.53） |
-| 眼底血管分割 | 簡化 U-Net | 驗證集 Dice 0.77 |
+| 乳癌良惡性分類(https://github.com/evelynchou1220-beep/1029_breast-cancer-classification) | LDA、QDA、SVM 比較（R） |
+| 心電圖異常偵測 | 1D 殘差網路 + Focal Loss |
+| 皮膚病變分類 | EfficientNetB0 遷移學習 |
+| 眼底血管分割 | 簡化 U-Net |
 
 ### 其他專案
 
