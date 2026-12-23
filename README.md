@@ -40,12 +40,12 @@
 
 ### 醫療 AI 實作
 
-| 主題 | 方法 |
-|------|------|------|
-| 乳癌良惡性分類(https://github.com/evelynchou1220-beep/1029_breast-cancer-classification) | LDA、QDA、SVM 比較（R） |
-| 心電圖異常偵測 | 1D 殘差網路 + Focal Loss |
-| 皮膚病變分類 | EfficientNetB0 遷移學習 |
-| 眼底血管分割 | 簡化 U-Net |
+| 主題 | 方法 | 
+|------|------| 
+| 乳癌良惡性分類(https://github.com/evelynchou1220-beep/1029_breast-cancer-classification) | LDA、QDA、SVM 比較（R） | 
+| 心電圖異常偵測 | 1D 殘差網路 + Focal Loss | 
+| 皮膚病變分類 | EfficientNetB0 遷移學習 | 
+| 眼底血管分割 | 簡化 U-Net | 
 
 ### 其他專案
 
