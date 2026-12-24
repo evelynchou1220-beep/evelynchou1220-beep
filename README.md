@@ -1,5 +1,5 @@
 # 周映妤
-
+https://evelynchou1220-beep.github.io/index.html#home
 
 ## 💼 經歷
 
@@ -22,10 +22,10 @@
 
 | 類別 | 技術 |
 |------|------|
-| 前端與 App | HTML、CSS、JavaScript、Angular、Flutter、Android Studio |
-| 後端 | Python、PHP（Laravel）、RESTful API、Redis、Power Automate |
-| 資料庫與雲端 | MySQL、SQLite、Firebase、Supabase、Azure、Cloudflare |
-| 生成式 AI | LLM、RAG、LangChain、LangGraph、n8n |
+| 前端與 App | HTML、CSS、JavaScript、Angular、Flutter |
+| 後端 | PHP（Laravel）、Redis、Power Automate |
+| 資料庫與雲端 | MySQL、Firebase、Supabase、Azure、Cloudflare |
+| 生成式 AI | RAG、LangChain、LangGraph、n8n |
 | 資料分析與機器學習 | Python、R、TensorFlow/Keras、PyTorch |
 
 ## 🚀 精選專案
